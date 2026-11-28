@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+.DS_Store
+*.log
+
+# NOTE: backend/.env is intentionally NOT ignored. The assignment requires it to
+# be committed. It holds only a local MongoDB URI and no secrets.
